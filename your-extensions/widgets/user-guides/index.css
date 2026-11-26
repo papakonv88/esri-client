@@ -8,8 +8,9 @@
 
 .guides-title {
   margin: 0 0 16px;
-  color: #2a6530;
-  font-size: 2.5rem;
+  color: #68b250;
+  font-family: "Avenir Next", sans-serif;
+  font-size: 36px;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -29,7 +30,8 @@
 
 .guides-section-title {
   margin: 0 0 10px;
-  color: #2a6530;
+  color: #68b250;
+  font-family: "Avenir Next", sans-serif;
   font-size: 1.65rem;
   font-weight: 700;
   line-height: 1.3;
@@ -266,10 +268,6 @@
 @media (max-width: 576px) {
   .guides-page {
     padding: 20px 16px 48px;
-  }
-
-  .guides-title {
-    font-size: 2rem;
   }
 
   .guides-pdf-card {

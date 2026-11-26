@@ -1,0 +1,196 @@
+.index-compare-modal {
+  padding: 24px 24px 16px;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* wider dialog (class lands on .modal-dialog or its wrapper depending on jimu-ui) */
+.index-compare-modal-dialog.modal-dialog,
+.index-compare-modal-dialog .modal-dialog {
+  max-width: 1100px;
+  width: 95vw;
+}
+
+.index-compare-title {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.index-compare-description {
+  margin: 0 0 32px;
+  font-size: 13px;
+  color: #595959;
+}
+
+/* labels row and each data row share the same 3-column grid */
+.index-compare-labels,
+.index-compare-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 78px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.index-compare-labels {
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.index-compare-row {
+  margin-bottom: 12px;
+}
+
+/* dropdowns (same jimu-ui Dropdown used by the header filters) */
+.index-compare-dropdown {
+  width: 100%;
+  min-width: 0;
+}
+
+.index-compare-dropdown-btn,
+.index-compare-dropdown-btn.btn {
+  width: 100%;
+  min-width: 0;
+  text-align: left;
+  color: #2b2b2b !important;
+  background-color: #ffffff !important;
+  border: 1px solid #959595 !important;
+}
+
+.index-compare-dropdown-btn:hover,
+.index-compare-dropdown-btn:focus {
+  background-color: #f0f0f0 !important;
+}
+
+/* caret / icons inside the button */
+.index-compare-dropdown-btn svg,
+.index-compare-dropdown-btn .jimu-icon,
+.index-compare-dropdown-btn .jimu-icon svg {
+  color: #2b2b2b !important;
+  fill: #2b2b2b !important;
+}
+
+.index-compare-dropdown-text {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.index-compare-dropdown-placeholder {
+  color: #767676;
+}
+
+.index-compare-dropdown-menu {
+  z-index: 3000;
+  max-width: 420px;
+  background-color: #ffffff !important;
+}
+
+.index-compare-dropdown-menu .dropdown-item,
+.index-compare-dropdown-menu .dropdown-item span {
+  color: #2b2b2b !important;
+  background-color: transparent;
+}
+
+.index-compare-dropdown-menu .dropdown-item:hover,
+.index-compare-dropdown-menu .dropdown-item:focus {
+  background-color: #e8f0e0 !important;
+}
+
+.index-compare-dropdown-menu .dropdown-item.active,
+.index-compare-dropdown-menu .dropdown-item.active span {
+  background-color: #3f7d20 !important;
+  color: #ffffff !important;
+}
+
+.index-compare-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #8a5a00;
+  background-color: #fff4ce;
+  border: 1px solid #f0c36d;
+  border-radius: 2px;
+}
+
+.index-compare-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.index-compare-status {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 13px;
+  color: #595959;
+}
+
+.index-compare-actions {
+  display: flex;
+  gap: 6px;
+  width: 78px;
+}
+
+.index-compare-action-btn,
+.index-compare-action-btn.btn {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  padding: 0;
+  flex: 0 0 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.index-compare-action-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.index-compare-actions-spacer-btn {
+  flex: 0 0 32px;
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-width: 576px) {
+  .index-compare-labels {
+    display: none;
+  }
+
+  .index-compare-row {
+    grid-template-columns: minmax(0, 1fr) 78px;
+  }
+
+  .index-compare-row .index-compare-dropdown {
+    grid-column: 1;
+  }
+
+  .index-compare-row .index-compare-actions {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  /* slot of the new widget in the right-hand tool stack (mobile position) */
+  div[data-layoutid="layout_55"][data-layoutitemid="12"],
+  div[data-layoutid="layout_18"][data-layoutitemid="11"] {
+    overflow: visible;
+    min-width: 16px;
+    min-height: 16px;
+    position: absolute;
+    right: 10px;
+    top: 225px;
+    width: 32px;
+    height: 32px;
+  }
+}

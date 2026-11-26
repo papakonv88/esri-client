@@ -25,8 +25,8 @@ export const getPixelValue = async (view, mapPoint, layer) => {
       new SpatialReference({ wkid: 2100 }),
     );
 
-    const extent = view.extent;
-    const mapExtent = `${extent.xmin},${extent.ymin},${extent.xmax},${extent.ymax}`;
+    // mapExtent must match sr (2100); view.extent is typically Web Mercator
+    const mapExtent = `${projectedExtent.xmin},${projectedExtent.ymin},${projectedExtent.xmax},${projectedExtent.ymax}`;
 
     const width = view.width;
     const height = view.height;
@@ -40,7 +40,7 @@ export const getPixelValue = async (view, mapPoint, layer) => {
       returnGeometry: true,
       returnUnformattedValues: true,
       returnZ: false,
-      tolerance: 3,
+      tolerance: 0,
       imageDisplay: imageDisplay,
       geometry: JSON.stringify({ x: layerPoint.x, y: layerPoint.y }),
       geometryType: "esriGeometryPoint",

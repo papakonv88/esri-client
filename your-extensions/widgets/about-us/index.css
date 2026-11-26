@@ -3,8 +3,10 @@
 }
 
 .about-title {
-    font-size: 2.5rem;
-    color: #2a6530;
+    font-family: "Avenir Next", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #68b250;
     margin-bottom: 70px;
 }
 
@@ -47,8 +49,8 @@ ol.about-list {
     }
 
     .about-title {
-        font-size: 2.5rem;
-        color: #2a6530;
+        font-size: 36px;
+        color: #68b250;
         margin-bottom: 20px;
     }
 
