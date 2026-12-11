@@ -5,8 +5,9 @@ import timelines from "../../../rasters-menu/src/runtime/filters/timeline";
 import scenarios from "../../../rasters-menu/src/runtime/filters/scenarios";
 
 const HOST = "https://geohub.necca.gov.gr";
-const IMAGE_SERVICES = `${HOST}/server/rest/services/imagery`;
+// Image services and map services of every layer live in the same folder.
 const MAP_SERVICES = `${HOST}/server/rest/services/AdaptiveGreece`;
+const IMAGE_SERVICES = MAP_SERVICES;
 const PORTAL_REST = `${HOST}/portal/sharing/rest`;
 
 const CONCURRENCY = 4;
