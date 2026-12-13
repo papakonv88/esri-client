@@ -13,7 +13,7 @@ import {links} from "./links.ts";
 
 const menuPortal = document.querySelector('[data-testid="pageRenderer"]');
 
-const MOBILE_BREAKPOINT = 576; // Match CSS breakpoint
+const MOBILE_BREAKPOINT = 767; // Match CSS breakpoint (max-width: 767px)
 
 const Widget = () => {
     const {locale, setAppLocale} = useLocale();

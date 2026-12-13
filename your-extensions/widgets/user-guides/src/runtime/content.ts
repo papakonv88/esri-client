@@ -14,7 +14,6 @@ export type GuideContent = {
   guideTitle: string;
   guideName: string;
   guideDescription: string;
-  guideFileLabel: string;
   viewGuide: string;
   downloadPdf: string;
   viewUrl: string;
@@ -40,7 +39,6 @@ const greek: GuideContent = {
   guideName: "Οδηγός Χρήσης Γεωχωρικού Εργαλείου",
   guideDescription:
     "Αναλυτικές οδηγίες για την πλοήγηση και τη χρήση του Γεωχωρικού Εργαλείου, την επιλογή και απεικόνιση κλιματικών δεδομένων, τη χρήση των διαθέσιμων λειτουργιών του χάρτη, την προβολή χρονοσειρών και τη λήψη δεδομένων.",
-  guideFileLabel: "PDF οδηγός",
   viewGuide: "Προβολή Οδηγού",
   downloadPdf: "Λήψη PDF",
   viewUrl: "",
@@ -93,7 +91,6 @@ const english: GuideContent = {
   guideName: "Geospatial Tool User Guide",
   guideDescription:
     "Detailed guidance on navigating and using the Geospatial Tool, selecting and visualising climate data, using the available map features, viewing time series and downloading data.",
-  guideFileLabel: "PDF guide",
   viewGuide: "View Guide",
   downloadPdf: "Download PDF",
   viewUrl: "",

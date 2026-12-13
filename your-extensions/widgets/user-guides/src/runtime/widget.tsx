@@ -38,18 +38,6 @@ const PdfIcon = () => (
   </svg>
 );
 
-const FileGlyph = () => (
-  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-    <path
-      d="M4 1.5h5.2L12.5 4.8V14a.5.5 0 0 1-.5.5H4a.5.5 0 0 1-.5-.5V2a.5.5 0 0 1 .5-.5Z"
-      fill="none"
-      stroke="#667078"
-      strokeWidth="1.2"
-    />
-    <path d="M9 1.7V5h3.2" fill="none" stroke="#667078" strokeWidth="1.2" />
-  </svg>
-);
-
 const BookIcon = () => (
   <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
     <path
@@ -227,10 +215,6 @@ const Widget = () => {
           <div className="guides-pdf-body">
             <h3 className="guides-card-title">{content.guideName}</h3>
             <p className="guides-card-text">{content.guideDescription}</p>
-            <div className="guides-file-label">
-              <FileGlyph />
-              <span>{content.guideFileLabel}</span>
-            </div>
             <div className="guides-actions">
               <button
                 type="button"

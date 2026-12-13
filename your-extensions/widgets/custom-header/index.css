@@ -19,6 +19,7 @@
     column-gap: 10px;
     height: fit-content;
     padding-top: 10px;
+    flex-shrink: 0; /* keep the natural width instead of squeezing the items */
 }
 
 /* Class for non-hover, non-active links */
@@ -29,6 +30,7 @@
     font-style: normal !important; /* Normal font style */
     border-bottom: 2px solid rgba(0, 0, 0, 0) !important; /* Transparent border */
     font-size: 1rem;
+    white-space: nowrap; /* never wrap the text inside a menu item */
 }
 
 /* Class for hover effect */
@@ -107,7 +109,8 @@
     display: none;
 }
 
-@media (max-width: 576px) {
+/* Mobile / small tablet: burger menu (was 576px, the 5 menu items need more room) */
+@media (max-width: 767px) {
     .burger-container {
         position: absolute;
         top: 10px;
@@ -149,25 +152,7 @@
 
 }
 
-/* Small (sm): ≥576px */
-@media (min-width: 576px) {
-    .logo-wrapper {
-        margin-top: 5px
-    }
-    .header-container {
-        max-width: 540px;
-        flex-direction: column;
-        justify-content: center;
-    }
-
-    .menu-navigation {
-        display: flex;
-        column-gap: 10px;
-        height: fit-content;
-        padding-top: 5px;
-        width: max-content;
-    }
-}
+/* The old "sm" block (576-767px) was removed: those widths now use the burger menu above. */
 
 /* Medium (md): ≥768px */
 @media (min-width: 768px) {
@@ -184,7 +169,9 @@
         display: flex;
         column-gap: 10px;
         height: fit-content;
-        width: max-content;
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
         padding-top: 5px;
     }
 }
@@ -205,13 +192,16 @@
         column-gap: 10px;
         height: fit-content;
         padding-top: 5px;
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
 
 /* Large (lg): ≥1024px */
 @media (min-width: 1080px) {
     .header-container {
-        max-width: 900px;
+        max-width: 1040px; /* wider: the menu now has 5 items */
         justify-content: space-between;
         align-items: center;
         flex-direction: row;
@@ -221,13 +211,13 @@
 /* Extra large (xl): ≥1200px */
 @media (min-width: 1200px) {
     .header-container {
-        max-width: 980px;
+        max-width: 1140px;
     }
 }
 
 /* Extra extra large (xxl): ≥1400px */
 @media (min-width: 1400px) {
     .header-container {
-        max-width: 1200px;
+        max-width: 1320px;
     }
 }
